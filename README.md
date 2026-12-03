@@ -44,4 +44,3 @@ I build scalable web apps across the whole stack: React and Next.js on the front
 - **LinkedIn:** https://www.linkedin.com/in/mr-sura-1b6a0a320/
 - **YouTube:** https://www.youtube.com/@MrLeosura
 - **X:** https://x.com/sura_1921
-- **Email:** surafelyosef547@gmail.com
